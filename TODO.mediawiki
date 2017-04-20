@@ -13,6 +13,8 @@
 == Notes Tab ==
 == Logs Tab ==
 
+= Character Selection =
+
 = Combat Tracker =
 
 = Desktop =
